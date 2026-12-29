@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HabitInch Privacy Policy</title>
+<meta name="description" content="Privacy policy for HabitInch, an offline habit and streak tracker. Your data stays on your phone.">
+<style>
+:root{
+  --bg:#fbf7f1;--surface:#fff;--ink:#1b1812;--mute:#6a6254;--line:#ece3d6;
+  --a:#ff8f0f;--a2:#ffb347;--ad:#b85600;--soft:#fff3e2;--dark:#1d1408;
+  --r:22px;--shadow:0 1px 2px rgba(60,35,0,.05),0 8px 28px rgba(60,35,0,.06)
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#150e05;--surface:#221609;--ink:#fff3e4;--mute:#c4ae92;--line:#3a2813;
+  --a:#ff9a1f;--a2:#ffb457;--ad:#ffb457;--soft:#2f1d0c;--dark:#0e0903;--shadow:none}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font:16px/1.7 "Inter",system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans Bengali",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--ad);text-underline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+
+/* top bar */
+.bar{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:-.01em}
+.logo{width:30px;height:30px;border-radius:9px;background:linear-gradient(135deg,var(--a2),var(--a));display:grid;place-items:center}
+.bar a.btn{font-size:.85rem;font-weight:700;text-decoration:none;background:var(--ink);color:var(--bg);padding:8px 14px;border-radius:99px}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:radial-gradient(1200px 500px at 85% -10%,#ffb347 0,transparent 60%),linear-gradient(160deg,#ff9a1f,#ff7a00);color:#2a1500;border-radius:0 0 40px 40px}
+.hero .wrap{display:grid;grid-template-columns:1.25fr .75fr;gap:30px;align-items:center;padding-top:56px;padding-bottom:64px}
+.eyebrow{display:inline-block;background:rgba(255,255,255,.35);border:1px solid rgba(255,255,255,.55);padding:4px 12px;border-radius:99px;font-size:.78rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase}
+.hero h1{text-wrap:balance;font-size:clamp(2.1rem,5.4vw,3.4rem);line-height:1.05;letter-spacing:-.03em;margin:16px 0 12px;font-weight:850}
+.hero p.lead{font-size:1.1rem;max-width:34em;margin:0 0 22px;opacity:.88}
+.meta{display:flex;flex-wrap:wrap;gap:8px}
+.meta span{background:rgba(255,255,255,.9);color:#3a1d00;border-radius:12px;padding:6px 12px;font-size:.82rem;font-weight:700}
+.meta span small{display:block;font-weight:600;opacity:.6;font-size:.7rem;text-transform:uppercase;letter-spacing:.05em}
+
+.orbit{position:relative;width:min(300px,70vw);aspect-ratio:1;margin:0 auto}
+.orbit .ring{position:absolute;inset:0;border:2px dashed rgba(255,255,255,.65);border-radius:50%;animation:spin 40s linear infinite}
+.orbit .ring.r2{inset:17%;animation-duration:26s;animation-direction:reverse}
+.orbit i{position:absolute;width:42px;height:42px;margin:-21px;border-radius:50%;background:#fff;display:grid;place-items:center;box-shadow:0 4px 14px rgba(80,40,0,.2)}
+.orbit i svg{width:20px;height:20px;stroke:#d96c00;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.hub{position:absolute;inset:34%;display:grid;place-items:center;filter:drop-shadow(0 10px 24px rgba(90,40,0,.35));animation:breathe 3s ease-in-out infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes breathe{50%{transform:scale(1.06)}}
+@media (prefers-reduced-motion:reduce){.orbit .ring,.hub{animation:none}}
+
+/* facts */
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:-34px;position:relative}
+.fact{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:18px;box-shadow:var(--shadow);text-align:center}
+.fact .ic{width:44px;height:44px;margin:0 auto 8px;border-radius:14px;background:var(--soft);display:grid;place-items:center}
+.fact svg{width:22px;height:22px;stroke:var(--ad);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.fact b{display:block;font-size:.98rem;line-height:1.25}
+.fact span{display:block;font-size:.8rem;line-height:1.4;color:var(--mute);margin-top:2px}
+
+/* layout */
+.layout{display:grid;grid-template-columns:230px 1fr;gap:34px;margin:44px 0 40px;align-items:start}
+nav.toc{position:sticky;top:84px;font-size:.9rem}
+nav.toc h4{margin:0 0 10px;font-size:.72rem;letter-spacing:.09em;text-transform:uppercase;color:var(--mute)}
+nav.toc a{display:flex;gap:10px;align-items:center;padding:7px 10px;border-radius:10px;color:var(--mute);text-decoration:none;font-weight:600}
+nav.toc a:hover{background:var(--soft);color:var(--ink)}
+nav.toc a em{font-style:normal;width:20px;height:20px;border-radius:7px;background:var(--soft);color:var(--ad);font-size:.72rem;font-weight:800;display:grid;place-items:center}
+
+section.s{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:26px 28px;margin-bottom:16px;box-shadow:var(--shadow)}
+section.s header{display:flex;gap:14px;align-items:center;margin-bottom:12px}
+section.s .n{flex:none;width:40px;height:40px;border-radius:13px;background:linear-gradient(135deg,var(--a2),var(--a));display:grid;place-items:center;color:#2a1500;font-weight:850}
+section.s h2{margin:0;font-size:1.3rem;letter-spacing:-.01em}
+section.s p{margin:0 0 10px;color:var(--ink)}
+section.s p:last-child{margin-bottom:0}
+.perm{display:grid;gap:10px;margin-top:6px}
+.perm div{display:grid;grid-template-columns:42px 1fr;gap:14px;padding:14px;border:1px solid var(--line);border-radius:16px;background:var(--bg)}
+.perm .pi{width:42px;height:42px;border-radius:13px;background:var(--soft);display:grid;place-items:center}
+.perm svg{width:20px;height:20px;stroke:var(--ad);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.perm b{display:block;margin-bottom:2px}
+.perm p{font-size:.93rem;color:var(--mute)!important}
+.tag{display:inline-block;font-size:.68rem;font-weight:800;letter-spacing:.05em;text-transform:uppercase;background:var(--soft);color:var(--ad);border-radius:99px;padding:2px 9px;margin-left:6px;vertical-align:2px}
+
+.contact{background:linear-gradient(160deg,#2a1a09,#171006);color:#fff3e4;border:0}
+.contact h2{color:#fff}
+.contact p{color:#e8d6bd!important}
+.contact a{color:#ffb457}
+.contact dl{display:grid;grid-template-columns:max-content 1fr;gap:6px 18px;margin:14px 0 0}
+.contact dt{color:#b99d78;font-size:.88rem} .contact dd{margin:0;font-weight:600}
+
+footer{border-top:1px solid var(--line);padding:26px 0 44px;color:var(--mute);font-size:.86rem;text-align:center}
+
+@media (max-width:860px){
+  .hero .wrap{grid-template-columns:1fr;padding-top:36px;padding-bottom:56px}
+  .orbit{width:min(230px,60vw)}
+  .facts{grid-template-columns:repeat(2,1fr)}
+  .layout{grid-template-columns:1fr}
+  nav.toc{display:none}
+  section.s{padding:20px}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute"><defs>
+  <symbol id="shield" viewBox="0 0 24 30"><path d="M12 1 3 4.8v8c0 5.8 3.8 10.4 9 12.7 5.2-2.3 9-6.9 9-12.7v-8z" fill="#fff"/><rect x="8" y="11.5" width="8" height="6.5" rx="1.4" fill="#ff8f0f"/><path d="M9.6 11.5V10a2.4 2.4 0 0 1 4.8 0v1.5" fill="none" stroke="#ff8f0f" stroke-width="1.5"/></symbol>
+</defs></svg>
+
+<div class="bar"><div class="wrap">
+  <div class="brand"><span class="logo"><svg width="16" height="19" viewBox="0 0 24 30"><use href="#shield"/></svg></span>HabitInch</div>
+  <a class="btn" href="#contact">Contact</a>
+</div></div>
+
+<div class="hero"><div class="wrap">
+  <div>
+    <span class="eyebrow">Privacy Policy</span>
+    <h1>Your data stays with you.</h1>
+    <p class="lead">HabitInch works fully offline. Everything you enter stays on your phone. We have no account system, no ads, no analytics and no internet permission, so we receive no data about you.</p>
+    <div class="meta">
+      <span><small>Effective</small>30 December 2026</span>
+      <span><small>Publisher</small>Nordvion Tech</span>
+      <span><small>App</small>eu.nordviontech.habitInch</span>
+    </div>
+  </div>
+  <div class="orbit" aria-hidden="true">
+    <div class="ring"></div><div class="ring r2"></div>
+    <i style="left:50%;top:0"><svg viewBox="0 0 24 24"><path d="M3 3l18 18M17.5 17.5H7a4 4 0 0 1-.7-7.9M9.3 5.6A5.5 5.5 0 0 1 18 9.5a4 4 0 0 1 3 5"/></svg></i>
+    <i style="left:93%;top:28%"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M5.6 5.6l12.8 12.8"/></svg></i>
+    <i style="left:93%;top:72%"><svg viewBox="0 0 24 24"><path d="M12 11v5M7 11V8a5 5 0 0 1 10 0v3"/><rect x="5" y="11" width="14" height="10" rx="2"/></svg></i>
+    <i style="left:50%;top:100%"><svg viewBox="0 0 24 24"><path d="M12 4a8 8 0 0 0-8 8M12 8a4 4 0 0 0-4 4v2M12 12v3a5 5 0 0 0 2.5 4.3M16 12a4 4 0 0 0-4-4M20 12a8 8 0 0 0-8-8"/></svg></i>
+    <i style="left:7%;top:72%"><svg viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="3"/><path d="M11 18h2"/></svg></i>
+    <i style="left:7%;top:28%"><svg viewBox="0 0 24 24"><path d="M3 6h18M8 6V4h8v2M6 6l1 14h10l1-14"/></svg></i>
+    <div class="hub"><svg viewBox="0 0 24 30" width="100%"><use href="#shield"/></svg></div>
+  </div>
+</div></div>
+
+<div class="wrap">
+  <div class="facts">
+    <div class="fact"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 3l18 18M17.5 17.5H7a4 4 0 0 1-.7-7.9M9.3 5.6A5.5 5.5 0 0 1 18 9.5a4 4 0 0 1 3 5"/></svg></div><b>Works offline</b><span>No internet permission</span></div>
+    <div class="fact"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M5.6 5.6l12.8 12.8"/></svg></div><b>No ads, no tracking</b><span>No analytics tools</span></div>
+    <div class="fact"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6M3 3l18 18"/></svg></div><b>No account</b><span>Nothing to sign up for</span></div>
+    <div class="fact"><div class="ic"><svg viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="3"/><path d="M11 18h2"/></svg></div><b>On your phone</b><span>Private app storage</span></div>
+  </div>
+
+  <div class="layout">
+    <nav class="toc" aria-label="Contents">
+      <h4>On this page</h4>
+      <a href="#stores"><em>1</em>What the app stores</a>
+      <a href="#perms"><em>2</em>Permissions</a>
+      <a href="#backup"><em>3</em>Backups and sharing</a>
+      <a href="#buy"><em>4</em>Purchases</a>
+      <a href="#kids"><em>5</em>Children</a>
+      <a href="#contact"><em>6</em>Changes and contact</a>
+    </nav>
+
+    <main>
+      <section class="s" id="stores">
+        <header><span class="n">1</span><h2>What the app stores</h2></header>
+        <p>Your habits, daily progress, notes, settings and reminders are stored only on your device, in the app's private storage.</p>
+        <p>Uninstalling the app, or using <b>Settings &gt; Delete all data</b>, removes them. We cannot see or recover them, because they never leave your phone.</p>
+      </section>
+
+      <section class="s" id="perms">
+        <header><span class="n">2</span><h2>Permissions</h2></header>
+        <p>Each permission has one purpose. You can refuse or withdraw any of them in Android settings.</p>
+        <div class="perm">
+          <div><span class="pi"><svg viewBox="0 0 24 24"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9M10 21a2 2 0 0 0 4 0"/></svg></span>
+            <span><b>Notifications, vibration, exact alarms, start after restart</b><p>To show the reminders you set, on time, and to restore them after the phone restarts.</p></span></div>
+          <div><span class="pi"><svg viewBox="0 0 24 24"><path d="M12 4a8 8 0 0 0-8 8M12 8a4 4 0 0 0-4 4v2M12 12v3a5 5 0 0 0 2.5 4.3M16 12a4 4 0 0 0-4-4M20 12a8 8 0 0 0-8-8"/></svg></span>
+            <span><b>Fingerprint or face <span class="tag">Optional</span></b><p>Only to unlock the app if you turn on the lock. The app never sees your fingerprint; Android checks it.</p></span></div>
+          <div><span class="pi"><svg viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></span>
+            <span><b>Do Not Disturb access <span class="tag">Optional</span></b><p>Only if you choose it, so the focus timer can silence the phone.</p></span></div>
+          <div><span class="pi"><svg viewBox="0 0 24 24"><path d="M20.8 8.6a5 5 0 0 0-8.8-3.2 5 5 0 0 0-8.8 3.2c0 6 8.8 11.4 8.8 11.4s8.8-5.4 8.8-11.4z"/></svg></span>
+            <span><b>Health Connect: steps and sleep, read only <span class="tag">Optional</span></b><p>Only if you link a habit to steps or sleep. The values are read on the phone to fill in that habit. They are not sent anywhere, not shared and not used for advertising. You can withdraw permission at any time in Health Connect.</p></span></div>
+        </div>
+      </section>
+
+      <section class="s" id="backup">
+        <header><span class="n">3</span><h2>Backups and sharing</h2></header>
+        <p>A backup file is created only when you ask, and is saved where you choose. You can protect it with a password. Sharing a progress image sends it only to the app you pick.</p>
+      </section>
+
+      <section class="s" id="buy">
+        <header><span class="n">4</span><h2>Purchases</h2></header>
+        <p>Pro (monthly, yearly or lifetime) is bought through Google Play. Google handles the payment and your payment details; the app never sees them.</p>
+        <p>Google may share your purchase status with the app so it can unlock Pro. See <a href="https://policies.google.com/privacy" rel="noopener">Google's privacy policy</a> for how Google handles purchase data.</p>
+      </section>
+
+      <section class="s" id="kids">
+        <header><span class="n">5</span><h2>Children</h2></header>
+        <p>The app is not directed at children under 13.</p>
+      </section>
+
+      <section class="s contact" id="contact">
+        <header><span class="n">6</span><h2>Changes and contact</h2></header>
+        <p>If this policy changes, the effective date above changes. Questions are welcome.</p>
+        <dl>
+          <dt>Email</dt><dd><a href="mailto:hello@nordviontech.eu">hello@nordviontech.eu</a></dd>
+          <dt>Publisher</dt><dd>Nordvion Tech</dd>
+          <dt>Address</dt><dd>Haartmaninkatu 4, Building 14, Terkko Health Hub, 00290 Helsinki, Finland</dd>
+          <dt>Website</dt><dd><a href="https://nordviontech.eu" rel="noopener">nordviontech.eu</a></dd>
+        </dl>
+      </section>
+    </main>
+  </div>
+</div>
+
+<footer><div class="wrap">&copy; 2026 Nordvion Tech · HabitInch · Effective 30 December 2026</div></footer>
+</body>
+</html>
